@@ -22,7 +22,14 @@ For routine fixes or documentation polishing, a descriptive Git commit is enough
 
 Use `YYYY-MM-DD-short-descriptive-topic.md` (for example, `2026-10-31-reproducibility-design.md`). Make one record per logical event. If two events occur on the same day, give them different topic slugs. Do not produce a new file for every coding step.
 
-Start from [TEMPLATE.md](TEMPLATE.md) if it helps, but omit irrelevant sections. Prefer concise records with concrete links or evidence. Clearly separate proposed, implemented, tested, and unverified claims.
+Start from [TEMPLATE.md](TEMPLATE.md) if it helps, but omit irrelevant sections. Prefer concise records with concrete links or evidence. Clearly separate proposed, implemented, tested, and unverified claims, and write **Not run** for checks that were not performed. Do not paste session transcripts or step-by-step activity.
+
+When a record also changes user-facing behavior, link it from the matching `CHANGELOG.md` entry.
+
+## Who filled it in
+
+- **Responsible:** the human who owns the record. An agent leaves this for a person to fill in or confirm.
+- **AI assistance:** when an agent writes or substantially edits a record, it names the tool and the exact model identifier the tool reports (not a guessed or marketing name; write "model not reported" if it cannot tell), says briefly what it did (for example, drafted the analysis or ran the evaluation), and says what remains for a person to verify.
 
 If one kind of record comes to dominate the folder (for example, many experiment runs burying a few design decisions), move that kind into a subfolder such as `records/experiments/` and keep the same filename convention there. Update links when you do.
 
